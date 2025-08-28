@@ -20,7 +20,7 @@ sections:
         text: Read the docs
         url: https://docs.hugoblox.com
       announcement:
-        text: "Announcing the release of version 1."
+        text: "Watch our demo video here."
         link:
           text: "Read more"
           url: "/blog/"
